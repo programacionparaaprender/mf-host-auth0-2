@@ -4,6 +4,7 @@ module.exports = withModuleFederationPlugin({
 
   remotes: {
     "mfe1": "http://localhost:3000/remoteEntry.js",    
+    "mf-component1": "http://localhost:4201/remoteEntry.js", 
   },
 
   shared: {

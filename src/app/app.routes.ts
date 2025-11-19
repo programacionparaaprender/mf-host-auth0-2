@@ -6,6 +6,10 @@ import { Routes } from '@angular/router';
 import { AuthLoginGuard } from './services/auth-login.guard';
 import { PrincipalComponent } from './views/principal/principal.component';
 import { ProfileComponent } from './views/profile/profile.component';
+import { LoginComponent } from './views/login/login.component';
+import { MyComponentComponent } from './views/my-component/my-component.component';
+import { ListProductsComponent } from './views/products/list-products/list-products.component';
+import { ListUserComponent } from './views/users/list-users/list-users.component';
 
 
 export const routes: Routes = [
@@ -41,6 +45,14 @@ export const routes: Routes = [
         },
       ],
     },
+    { 
+      //canActivate: [AuthLoginGuard], // 👈 redirige al login si no está autenticado
+      path: 'login' , component: LoginComponent
+    },
+    { 
+      //canActivate: [AuthLoginGuard], // 👈 redirige al login si no está autenticado
+      path: 'registro' , component: ComponenteLocalComponent
+    },
     {
       canActivate: [AuthLoginGuard], // 👈 redirige al login si no está autenticado
       path: 'remoto',
@@ -53,6 +65,9 @@ export const routes: Routes = [
           exposedModule: './RemotoComponent',
         }).then((m) => m.RemotoComponent),
     },
+    { path: 'component' , component: MyComponentComponent},
+    { path: 'list-products' , component: ListProductsComponent},
+    { path: 'list-users' , component: ListUserComponent},
     /*{
       path: 'login',
       loadComponent: () =>

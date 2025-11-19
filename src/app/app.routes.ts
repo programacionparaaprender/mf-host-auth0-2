@@ -10,8 +10,9 @@ import { ProfileComponent } from './views/profile/profile.component';
 
 export const routes: Routes = [
     { 
-      path: '',  redirectTo: '/principal', pathMatch: 'full' },
-       { 
+      path: '',  redirectTo: '/principal', pathMatch: 'full' 
+    },
+    { 
       canActivate: [AuthLoginGuard], // 👈 redirige al login si no está autenticado
       path: 'profile' , component: ProfileComponent
     },

@@ -57,6 +57,10 @@ Configurar cors en permisos
 ### comandos aws s3 despliegue en bucket compartido
 >- aws s3 sync dist/mf-host s3://mf-host-and-remote/
 
+### actualizar versión de angular
+>- ng update @angular/cli@19 @angular/core@19
+>- ng update @angular/cli@20 @angular/core@20
+
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.4.
 

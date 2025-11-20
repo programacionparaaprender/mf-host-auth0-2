@@ -1,5 +1,4 @@
 import { Component, OnInit } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { AuthService } from '@auth0/auth0-angular';
 import { LoginButtonComponent } from '../login-button/login-button.component';
 import { LogoutButtonComponent } from '../logout-button/logout-button.component';
@@ -9,7 +8,7 @@ import { firstValueFrom } from 'rxjs';
 @Component({
   selector: 'app-authentication-button',
   standalone: true,
-  imports: [AsyncPipe, RouterOutlet, LoginButtonComponent, LogoutButtonComponent, CommonModule],
+  imports: [AsyncPipe, LoginButtonComponent, LogoutButtonComponent, CommonModule],
   templateUrl: './authentication-button.component.html',
   styleUrls: ['./authentication-button.component.scss']
 })

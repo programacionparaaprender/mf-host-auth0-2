@@ -5,8 +5,6 @@ import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
 import { MenuComponent } from "../menu/menu.component";
 import { SidebarComponent } from "../sidebar/sidebar.component";
-import { FooterComponent } from "../footer/footer.component";
-import { ComponenteLocalComponent } from "../componente-local/componente-local.component";
 
 
 @Component({
@@ -15,9 +13,7 @@ import { ComponenteLocalComponent } from "../componente-local/componente-local.c
   imports:[
       RouterOutlet,
       MenuComponent,
-      SidebarComponent,
-      FooterComponent,
-      ComponenteLocalComponent],
+      SidebarComponent],
   templateUrl: './principal.component.html',
   styleUrls: ['./principal.component.css']
 })

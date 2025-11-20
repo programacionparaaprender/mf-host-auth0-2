@@ -18,6 +18,9 @@ import { userReducer } from './store/users/users.reducer'
 import { ProductEffects } from './store/product/product.effects';
 import { CounterEffects } from './store/counter/counter.effects';
 
+import {provideTranslateService, TranslateService} from "@ngx-translate/core";
+import {provideTranslateHttpLoader} from "@ngx-translate/http-loader";
+
 export function localStorageSyncReducer(
   reducer: ActionReducer<any>
 ): ActionReducer<any> {
@@ -58,6 +61,14 @@ export const appConfig: ApplicationConfig = {
       maxAge: 25,
       logOnly: environment.production,
     }),
-    //provideEffects([ProductEffects])
+    //provideEffects([ProductEffects]),
+    provideTranslateService({
+      lang: 'en',
+      fallbackLang: 'en',
+      loader: provideTranslateHttpLoader({
+        prefix: '/i18n/',
+        suffix: '.json'
+      })
+    }),
   ]
 };

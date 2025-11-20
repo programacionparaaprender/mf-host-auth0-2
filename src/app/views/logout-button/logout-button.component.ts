@@ -1,12 +1,11 @@
 import { DOCUMENT } from '@angular/common';
 import { Component, Inject, OnInit } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { AuthService } from '@auth0/auth0-angular';
 
 @Component({
   selector: 'app-logout-button',
   standalone: true,
-  imports: [RouterOutlet],
+  imports: [],
   templateUrl: './logout-button.component.html',
   styleUrls: ['./logout-button.component.scss']
 })
